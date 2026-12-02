@@ -1,0 +1,50 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.learnstep.kids"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="35" />
+10
+11    <application
+11-->E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\src\main\AndroidManifest.xml:2:5-19:19
+12        android:allowBackup="true"
+12-->E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\src\main\AndroidManifest.xml:3:9-35
+13        android:debuggable="true"
+14        android:extractNativeLibs="false"
+15        android:icon="@drawable/ic_launcher"
+15-->E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\src\main\AndroidManifest.xml:4:9-45
+16        android:label="LearnStep Kids"
+16-->E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\src\main\AndroidManifest.xml:5:9-39
+17        android:supportsRtl="true"
+17-->E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\src\main\AndroidManifest.xml:6:9-35
+18        android:theme="@style/AppTheme"
+18-->E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\src\main\AndroidManifest.xml:7:9-40
+19        android:usesCleartextTraffic="false" >
+19-->E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\src\main\AndroidManifest.xml:8:9-45
+20        <activity
+20-->E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\src\main\AndroidManifest.xml:9:9-18:20
+21            android:name="com.learnstep.kids.MainActivity"
+21-->E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\src\main\AndroidManifest.xml:10:13-41
+22            android:configChanges="orientation|screenSize|keyboardHidden"
+22-->E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\src\main\AndroidManifest.xml:11:13-74
+23            android:exported="true"
+23-->E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\src\main\AndroidManifest.xml:12:13-36
+24            android:screenOrientation="portrait" >
+24-->E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\src\main\AndroidManifest.xml:13:13-49
+25            <intent-filter>
+25-->E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\src\main\AndroidManifest.xml:14:13-17:29
+26                <action android:name="android.intent.action.MAIN" />
+26-->E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\src\main\AndroidManifest.xml:15:17-69
+26-->E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\src\main\AndroidManifest.xml:15:25-66
+27
+28                <category android:name="android.intent.category.LAUNCHER" />
+28-->E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\src\main\AndroidManifest.xml:16:17-77
+28-->E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\src\main\AndroidManifest.xml:16:27-74
+29            </intent-filter>
+30        </activity>
+31    </application>
+32
+33</manifest>

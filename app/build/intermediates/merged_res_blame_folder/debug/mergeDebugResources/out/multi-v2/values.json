@@ -1,0 +1,28 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.learnstep.kids.app-mergeDebugResources-2:/values/values.xml",
+            "map": [
+                {
+                    "source": "E:\\chrome dwnlds v1\\LearnStep-Kids-Android-Project\\LearnStep-Kids-Android\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endLines": "9",
+                        "endColumns": "12",
+                        "endOffsets": "533"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "10",
+                        "endColumns": "12",
+                        "endOffsets": "572"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,4 @@
+com.learnstep.kids.test.app-androidTest-0 E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\build\generated\res\resValues\androidTest\debug
+com.learnstep.kids.test.app-mergeDebugAndroidTestResources-1 E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.learnstep.kids.test.app-mergeDebugAndroidTestResources-2 E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.learnstep.kids.test.app-debugAndroidTest-3 E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

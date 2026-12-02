@@ -1,0 +1,2 @@
+com.learnstep.kids:style/AppTheme = 0x7f020000
+com.learnstep.kids:drawable/ic_launcher = 0x7f010000

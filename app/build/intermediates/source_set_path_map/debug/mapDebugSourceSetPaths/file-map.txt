@@ -1,0 +1,7 @@
+com.learnstep.kids.app-pngs-0 E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\build\generated\res\pngs\debug
+com.learnstep.kids.app-resValues-1 E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\build\generated\res\resValues\debug
+com.learnstep.kids.app-packageDebugResources-2 E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.learnstep.kids.app-packageDebugResources-3 E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.learnstep.kids.app-debug-4 E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.learnstep.kids.app-debug-5 E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\src\debug\res
+com.learnstep.kids.app-main-6 E:\chrome dwnlds v1\LearnStep-Kids-Android-Project\LearnStep-Kids-Android\app\src\main\res
